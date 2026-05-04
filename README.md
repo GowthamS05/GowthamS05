@@ -53,8 +53,7 @@ User Query -> Local Rules -> Optional LLM Verification -> GuardResponse -> LLM A
 ## GitHub Snapshot
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=GowthamS05&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Gowtham's GitHub stats" height="165" />
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=GowthamS05&theme=tokyonight&hide_border=true" alt="Gowtham's GitHub streak" height="165" />
+  <img src="https://streak-stats.demolab.com?user=GowthamS05&theme=tokyonight&hide_border=true" alt="Gowtham's GitHub streak" height="165" />
 </p>
 
 <p align="center">
@@ -69,4 +68,3 @@ I write, build, and share work around GenAI engineering, AI safety, Angular arch
 - LinkedIn: [gowtham-subramanian-081776166](https://www.linkedin.com/in/gowtham-subramanian-081776166/)
 - Portfolio: [gowthams05.github.io/Latest-Portfolio](https://gowthams05.github.io/Latest-Portfolio/)
 - Medium: [@techieman](https://medium.com/@techieman)
-
